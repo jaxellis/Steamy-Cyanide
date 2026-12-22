@@ -1,71 +1,66 @@
-# 🖥️ Steamy-Cyanide
+# Steamy-Cyanide
 
-**A Vibrant Cyan & Deep AMOLED Black Theme for Steam**  
-_Breathe new life into your Steam client with this electrifying cyberpunk-inspired visual experience_
+A black and cyan theme for Steam. The Library background is pure black, with
+dark gray panels and cyan highlights for sidebar icons, scrollbars, and
+download stats. The theme also covers game pages, mini profiles, and
+Friends & Chat.
 
-## ✨ Features
+## Install
 
-- **Dual-Tone Dominance**: Striking cyan accents meet true AMOLED blacks
-- **SFP-Compatible**: Works seamlessly with Steam Friends Patcher
-- **Easy Customization**: Modify colors in minutes with simple CSS edits
-- **Optimized Readability**: High-contrast design for extended gaming sessions
-- **Cloud-Powered Updates**: Automatically receive theme improvements via cloud-hosted CSS
+1. Download and extract [SFP](https://github.com/PhantomGamers/SFP/releases/latest)
+   and [Steamy-Cyanide](https://github.com/jaxellis/Steamy-Cyanide/archive/refs/heads/main.zip).
+2. Exit Steam. Copy the four CSS files from the theme’s [`steamui`](steamui)
+   folder into Steam’s existing `steamui` folder. Back up any files with matching
+   names first.
+3. Run `SFP_UI` and start Steam through SFP. Leave SFP running while you use
+   Steam. See the [SFP instructions](https://github.com/PhantomGamers/SFP#instructions)
+   if you usually launch Steam another way.
 
-## 🚀 Quick Start
+On a default Windows install, the files should end up here:
 
-### 📥 Prerequisites
+```text
+C:\Program Files (x86)\Steam\steamui\
+├── config.css
+├── friends.custom.css
+├── libraryroot.custom.css
+└── webkit.css
+```
 
-- **[Steam Friends Patcher](https://github.com/PhantomGamers/SFP/)** _(Mandatory for theme injection)_
+## Change the colors
 
-### ⚙️ Installation Guide
+Edit the copy of [`config.css`](steamui/config.css) in your Steam folder.
+To swap cyan for another accent, change the first three numbers on both lines
+under `/* Custom Color */`. The last number controls opacity.
 
-1. **Install** [Steam Friends Patcher](https://github.com/PhantomGamers/SFP/)
-2. **Clone/Download** this repository
-3. **Copy** the `steamui` folder to your Steam directory:
-   ```bash
-   # Typical Windows path:
-   C:\Program Files (x86)\Steam
-   ```
-4. **Enable** "Run on boot" in SFP settings
-5. **Restart Steam** and bathe in cyan glory! 💙
+```css
+--yourcolor: rgba(0, 255, 255, 1);
+--yourcolordarker: rgba(0, 255, 255, 0.5);
+```
 
-## 🎨 Customization Central
+To change just one part of the theme, look under `/* FEATURE COLORS */`.
+For example, setting `--scrollbar: var(--green);` turns the scrollbars
+green and leaves the rest of the accents cyan.
 
-Make it _yours_ with simple color tweaks:
+Friends & Chat has its own settings in [`friends.custom.css`](steamui/friends.custom.css).
+Colors there use plain RGB values like `8, 127, 35`. You can also change
+avatar shape and spacing near the top of the file.
 
-1. Open `config.css` in any text editor
-2. Modify these core variables:
-   ```css
-   :root {
-	  --background-color: rgba(0, 0, 0, 1);
-	  --foreground-color: rgba(10, 10, 10, 1);
-   	--yourcolor: rgba(0, 255, 255, 1);
-   }
-   ```
-3. Save changes → SFP auto-applies updates!
+## Updates
 
-**Color Tools**:  
-🎨 [RGB Color Picker](https://www.rapidtables.com/web/color/RGB_Color.html)  
+The Library and Friends & Chat load most of their CSS from [`web-hosted`](web-hosted)
+through GitHub Pages. You only need to copy files again when the files in
+`steamui` change. Save your color edits before replacing them.
 
-## 🙏 Credits & Foundations
+Steam updates sometimes rename the CSS classes the theme relies on. A GitHub
+Actions workflow checks [steamui-watch](https://github.com/beallio/steamui-watch)
+daily for those changes in Steam’s stable client and proposes fixes for review.
 
-This theme stands on the shoulders of these giants:
+If a Steam update breaks the theme, [open an issue](https://github.com/jaxellis/Steamy-Cyanide/issues)
+with a screenshot of the affected view.
 
-- **Core Framework**:  
-  [AikoMidori](https://github.com/AikoMidori/)'s Steam Dark Mode
-- **Chat System**:  
-  [LazerFlash](https://github.com/LaserFlash/steam-chat-skin)
-- **Patching Magic**:  
-  [PhantomGamers](https://github.com/PhantomGamers/SFP/)
+## Credits
 
-## 🔄 Keep Updated
-    git pull origin main
-
-_Pro Tip: Backup your steamui folder before updating!_
-
----
-
-**💡 Made with ❤️ by [JaxEllis](https://github.com/jaxellis)**  
-_Found a bug? Want a new feature? [Open an issue](https://github.com/jaxellis/Steamy-Cyanide/issues)_
-
-_Transform your Steam experience today!_
+Steamy-Cyanide by [JaxEllis](https://github.com/jaxellis), based on
+[AikoMidori’s](https://github.com/AikoMidori/) Steam Dark Mode and
+[LaserFlash’s Steam Chat Skin](https://github.com/LaserFlash/steam-chat-skin).
+[PhantomGamers](https://github.com/PhantomGamers/SFP/) maintains SFP.
