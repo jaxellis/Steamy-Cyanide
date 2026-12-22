@@ -1,0 +1,53 @@
+name: Update Steam CSS selectors
+
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Preview the diff without creating a pull request
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: steam-css-stable
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CHANNEL: stable
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.15.3'
+      - run: python -m pip install -r tools/requirements.txt
+      - run: python -m unittest discover -s tools -v
+      - name: Update client selectors and show changes
+        run: |
+          python tools/update_css.py web-hosted --branch "$CHANNEL"
+          git diff -- web-hosted
+      - name: Open or refresh the update pull request
+        if: ${{ !inputs.dry_run }}
+        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
+        with:
+          branch: automation/steam-css-${{ env.CHANNEL }}
+          base: ${{ github.event.repository.default_branch }}
+          add-paths: |
+            web-hosted/*.css
+          commit-message: Update Steam ${{ env.CHANNEL }} CSS selectors
+          title: Update Steam ${{ env.CHANNEL }} CSS selectors
+          body: |
+            Updated client class selectors using [steamui-watch](https://beallio.github.io/steamui-watch/${{ env.CHANNEL }}.json).
+            Check the affected views in Steam before merging. Historical names can overlap with unrelated classes.
