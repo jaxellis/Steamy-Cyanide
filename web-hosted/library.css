@@ -1,26 +1,26 @@
 /* Spacer between header and main library container */
-._2CmrnGY-Amtd83ScJkFvx2 {
+._1vRnipgcEJM- {
 	display: none !important;
 }
 
 /* Slider Background / Above library */
-._2gSXCB6PbOlMxslr8hm6dm {
+._4jbG0oe2QO4- {
 	background: var(--background-color) !important;
 	background-image: none !important;
 }
 
 /* "What's New" Container */
-._17uEBe5Ri8TMsnfELvs8-N {
+.txLryFC2Jig- {
 	background-image: none !important;
 
 	/* "What's New" Text */
-	._2hfibYuzyMOQ0sj2egsHh0 {
+	.tnPNdVoAYFw- {
 		color: var(--yourcolor) !important;
 	}
 }
 
 /* "What's New" Game Title  */
-._3_xMyCJAh_Dv99KgZ54P3j {
+.MT95s3XfSEU- {
 	background-color: var(--foreground-color) !important;
 
 	&:hover {
@@ -34,7 +34,7 @@
 }
 
 /* Shelves / Add Shelves Container */
-._3Sb2o_mQ30IDRh0C72QUUu {
+.-Jz-lDb1AVM- {
 	background-image: none !important;
 }
 
@@ -44,7 +44,7 @@
 }
 
 /* Shelf: Sort By */
-._1tBzypb5E2AwNuBuVns9Hl {
+.O5lPglDeCIk- {
 	.DialogDropDown_CurrentDisplay {
 		background-color: var(--foreground-color) !important;
 		color: var(--textcolor) !important;
@@ -61,20 +61,20 @@
 }
 
 /* Shelf: All Games: "Sortable" Pill Info per game */
-._1LJqx_qFOC8199RBQO5kU8 {
+.etfNssUOoWY- {
 	background-color: var(--foreground-color) !important;
 	color: var(--textcolor) !important;
 	font-weight: bold;
 }
 
 /* "New to Library" banner */
-.N8aJrSpxQ6II4CY_aFdYI {
+.lQZUTlSqfik- {
 	background-color: var(--yourcolor) !important;
 	color: var(--foreground-color) !important;
 }
 
 /* Recent Games - First Game - Blur'd Background */
-._2d1hSvdpY5L2-GN1EnUb9Z {
+.tl3IX5nnQlU- {
 	background-color: var(--background-color) !important;
 }
 
@@ -154,15 +154,15 @@ Theme for Play/Stop/Download context menu is in the buttons above
 */
 
 /* Main Container  */
-.DesktopUI .PP7LM0Ow1K5qkR8WElLpt {
+.DesktopUI .JFSzUCtMXFw- {
 	background: var(--foreground-color) !important;
 }
 /* Button Container */
-._2EstNjFIIZm_WUSKm5Wt7n {
+.n2n5yuvfD-s- {
 	background: var(--foreground-color) !important;
 
 	/* Active button */
-	._18z-3vkWndCBO5WJgFldRK {
+	._1Zkw8Hwe0PE- {
 		background: var(--foreground-lighter-color) !important;
 		color: var(--yourcolor) !important;
 	}
@@ -176,7 +176,7 @@ Theme for Play/Stop/Download context menu is in the buttons above
 	}
 
 	/* Properties Button */
-	._1n7Wloe5jZ6fSuvV18NNWI {
+	._76JQCA2LSJ0- {
 		border: none !important;
 	}
 }

@@ -1,14 +1,14 @@
 /* Main Background */
-._3x1HklzyDs4TEjACrRO2tB {
+.jsz9DAW75D8- {
 	background-image: none !important;
 	background-color: var(--background-color) !important;
 
 	/* Library Home Container */
-	._2TKEazUUS3TlniZfpc8OOe {
+	.OMX-rn-oGME- {
 		background-color: unset !important;
 
 		/* Home & Category Buttons */
-		._3pSPluBgf0NeR1kkCLWMhR {
+		.B9s47JCLQwQ- {
 			background-color: var(--foreground-color) !important;
 
 			&:hover {
@@ -16,19 +16,19 @@
 			}
 
 			/* Home Button Steam Icon SVG */
-			._1ooROmAgkhoBH_o65yl9dJ > svg {
+			.ABwOYJ-0s1c- > svg {
 				fill: var(--yourcolor) !important;
 			}
 
 			/* Category Button Squares Grid */
-			._2tyaVs9BpqcW068aaOrO56 {
+			.BMkCriv0PH4- {
 				background-color: var(--yourcolor) !important;
 			}
 		}
 	}
 
 	/* Search + Filters Container */
-	._20QAC4WMXm8qFE8waUT5oo {
+	.jMO7czlJARs- {
 		background-color: var(--foreground-color) !important;
 
 		/* Search Input */
@@ -40,7 +40,7 @@
 		}
 
 		/* Filter Button */
-		.vCCmYvn9yQ_V8CpKupllU {
+		.CZ3RkTDychM- {
 			&:hover {
 				background-color: var(--foreground-lighter-color) !important;
 			}
@@ -52,7 +52,7 @@
 }
 
 /* Categories */
-._2sYIghGVXJr6tsQVvcryy8 {
+.MSDmMwRUhl8- {
 	background: linear-gradient(
 		to right,
 		var(--foreground-color) 40%,
@@ -65,7 +65,7 @@
 }
 
 /* Category Text */
-._3cV3O8FnPQqpJO5kIMUlLX {
+.YLKRbLP83xg- {
 	> span,
 	> div {
 		color: var(--textcolor) !important;
@@ -73,14 +73,14 @@
 }
 
 /* Category Selected Background */
-._2Dd4T78PcCTUVgOtDGFY5j,
-._2sNr7PFYcJZWNkEMCDVVPR {
+._5vCM-W9orgY-,
+.rOIqmU9Ripo- {
 	background: none !important;
 }
 
 /* SVG List Filters | Recent/Ready to play */
 /* .SVGIcon_SortBy, .SVGIcon_ReadyToPlay */
-._3mzKdQXht__YHo6PX1LmB6 {
+._7U251swWt7s- {
 	svg {
 		fill: var(--foreground-lighter-color) !important;
 
@@ -92,7 +92,7 @@
 	}
 
 	/* Active */
-	&._1QFFkxM5hw-43miIiylbwq svg {
+	&.RQcpt2-HN6o- svg {
 		fill: var(--yourcolor) !important;
 
 		circle,
@@ -106,18 +106,18 @@
 /* Game Hovered 
 Element created when game name is longer than the container width
 */
-._2-O4ZG0KrnSrzISHBKctFQ:hover,
-._2-O4ZG0KrnSrzISHBKctFQ._3cMVyOc-9F9Jvp3uKF7_xj {
+.-RwMs73Mz64-:hover,
+.-RwMs73Mz64-.m4Uw1LHj1yE- {
 	background: var(--foreground-color) !important;
 }
 
 /* Game Active/Focused */
-._1UBpAXP408Ez_L_mXhW5Q9._2-O4ZG0KrnSrzISHBKctFQ {
+.ODPRTCMa5g0-.-RwMs73Mz64- {
 	background: var(--foreground-color) !important;
 }
-._1UBpAXP408Ez_L_mXhW5Q9._2-O4ZG0KrnSrzISHBKctFQ :hover,
-._1UBpAXP408Ez_L_mXhW5Q9._2-O4ZG0KrnSrzISHBKctFQ:hover,
-._1UBpAXP408Ez_L_mXhW5Q9._2-O4ZG0KrnSrzISHBKctFQ._3cMVyOc-9F9Jvp3uKF7_xj {
+.ODPRTCMa5g0-.-RwMs73Mz64- :hover,
+.ODPRTCMa5g0-.-RwMs73Mz64-:hover,
+.ODPRTCMa5g0-.-RwMs73Mz64-.m4Uw1LHj1yE- {
 	background: linear-gradient(
 		to right,
 		var(--foreground-lighter-color) 20%,
@@ -128,11 +128,11 @@ Element created when game name is longer than the container width
 }
 
 /* Game Text */
-._2-O4ZG0KrnSrzISHBKctFQ._2ws8DONH9fxQjPXEmRpujE {
+.-RwMs73Mz64-.j5MzeD3aTVk- {
 	color: var(--textcolor);
 }
 
 /* "Update Queued" Text */
-.-BsLCHlCHg50lwvxnBWt1 > div {
+.YuhmDn-twd4- > div {
 	color: var(--yourcolor) !important;
 }

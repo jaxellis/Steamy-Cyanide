@@ -2144,15 +2144,15 @@
 	.avatarHolder:not(.ingame).awayOrSnooze
 	:nth-last-child(3).avatar,
 .friendsui-container
-	.miniProfileHover
+	._5Lh7SDuxPfc-
 	.avatarHolder:not(.offline):not(.awayOrSnooze):not(.ingame)
 	:nth-last-child(2).avatar,
 .friendsui-container
-	.miniProfileHover
+	._5Lh7SDuxPfc-
 	.avatarHolder:not(.offline).ingame
 	:nth-last-child(2).avatar,
 .friendsui-container
-	.miniProfileHover
+	._5Lh7SDuxPfc-
 	.avatarHolder:not(.offline).awayOrSnooze
 	:nth-last-child(2).avatar,
 .friendsui-container

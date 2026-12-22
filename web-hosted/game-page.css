@@ -1,5 +1,5 @@
 /* Game Info Bar */
-._3DeO92O5aVkcdwEBCJDjWm._3fLo166MlaNqP8r8tTyRz {
+._1SWAgrbh1FA-.nXL8r1X8zLo- {
 	background: linear-gradient(
 		to bottom,
 		color-mix(in srgb, var(--background-color) 50%, transparent) 0%,
@@ -7,30 +7,30 @@
 	) !important;
 
 	/* Buttons - Settings-info-fav */
-	._3qDWQGB0rtwM3qpXTb11Q- {
+	._9bDYflwE-1c- {
 		background: var(--foreground-color) !important;
 	}
 
 	/* Info Text */
-	._3m_zjRTQBqcfzCjXLXUHcR {
+	.gQw-04bIsx0- {
 		> div,
-		._2TYVGoD27ZMfjRirKQNLfk._2muiKHUkOiTvX-6arqnQUC {
+		._2a1N51LfkC0-.RNU2HDS6Af4- {
 			color: var(--textcolor) !important;
 		}
 	}
 
 	/* Earned->Total achievements bar */
-	._1FnTqlsi2_-TJf1d5apoS6 {
+	.kEXFYX9Rzf8- {
 		background: var(--yourcolor) !important;
 	}
 }
 
 /* Quick Links Container */
-._2r4TK4BAuU-J4FuF_O7v_5._3-V8vjmrwuJM6Ws3tsjFJj.Panel {
+.pPDrGEY0Zu4-.dK5e9X-GnA8-.Panel {
 	background: var(--background-color) !important;
 
 	/* Inner Container */
-	._31ptFGGMZrSQc5BCX1e5lm._3KfxIwlXEvum7FCD_AM2_t.Panel {
+	.EbDIB4Z1fD4-.zWuReAvfrRg-.Panel {
 		background: color-mix(
 			in srgb,
 			var(--foreground-color) 60%,
@@ -39,15 +39,15 @@
 		border: none !important;
 
 		/* Item Text */
-		._2sNDjgK9EWiPLdNGkjun-w {
+		.ZoCZEWLduxk- {
 			color: var(--textcolor) !important;
 		}
 
 		/* Item on Hover */
-		._1b6LYWVijW-9E4YV0keDWZ:hover {
+		._3SZtknmYAk4-:hover {
 			background: var(--foreground-lighter-color) !important;
 
-			._2sNDjgK9EWiPLdNGkjun-w {
+			.ZoCZEWLduxk- {
 				color: var(--yourcolor) !important;
 			}
 		}
@@ -55,29 +55,29 @@
 }
 
 /* Activity Container */
-._2OOzYVWIHaKXm6_7sscT9i .OhSdLYuggDtBcWjYP0j_9 {
+.Rj-AgYx4Awo- .HXrEg6CEJKI- {
 	background: var(--background-color) !important;
 
 	/* Review Game - "You've played for X hours" */
-	._3LE-6w1ItIAB4CKJFCa3Od {
+	.uSPWpZWGB-M- {
 		background: var(--foreground-color) !important;
 
 		/* Inner Container */
-		._2SAb6geDpe6toA1GaP0GjH {
+		.kz0P-9LLVOU- {
 			background: var(--foreground-color) !important;
 
 			/* Blue Title Text */
-			.qX4kNo6O0M-mYntdErKSJ {
+			.PdQnvZuz-so- {
 				color: var(--yourcolor) !important;
 			}
 
 			/* "Would you Recommend?" */
-			.My1beniJXh9pXud8rxYLK {
+			.kbUgrLXElZY- {
 				color: var(--textcolor) !important;
 			}
 
 			/* Buttons */
-			button._1kCN0pAntrcGCSmcc-vYdk {
+			button.EyKhYMC02pU- {
 				background: var(--foreground-lighter-color) !important;
 				color: var(--yourcolor) !important;
 				svg {
@@ -88,14 +88,14 @@
 	}
 
 	/* Post Game Summary - Achievements */
-	.SMWMsB-gz3WbYRK2HOm7i {
+	.eDGtQw63G7w- {
 		/* Title Text */
-		.P_gQ8X-yCsgXeXpP68KS0 {
+		._1ZDATBOMXwQ- {
 			color: var(--yourcolor) !important;
 		}
 
 		/* Achievements Contaianer */
-		._3fiHsLeD_6rtm6bM9lHlVL._2MKO5j24KqDdD-92hH5FXi {
+		.l7OvWzL4elc-._79OZ6noNYFA- {
 			background: radial-gradient(
 				100% 150% at 33% 45%,
 				color-mix(in srgb, var(--foreground-color) 60%, transparent) 0%,
@@ -106,13 +106,13 @@
 	}
 
 	/* Status Update Input Box */
-	._1JlC29Ic6L-QvL-39X_d-X {
+	._3hcvNUmPUSU- {
 		background: var(--foreground-color) !important;
 	}
 
 	/* Status Update Button Emoticon-Post */
-	button.bACIuqv-b_9TztCczFK19,
-	._2JSyABqFEh-v_dwaTnBydR {
+	button.BCC9TVr8XcI-,
+	._4zOfrIgara8- {
 		background: var(--foreground-color) !important;
 		color: var(--textcolor) !important;
 
@@ -128,7 +128,7 @@
 	}
 
 	/* Activity Card */
-	._1AYE16384J_ecLpN0sEYc5 {
+	.mODD0iSWLEQ- {
 		border: none !important;
 
 		> div {
@@ -140,15 +140,15 @@
 	}
 
 	/* Activity Card Achievements */
-	.NEMXhMlqXOCJwfgWlHXhT {
+	.jxUdB556VLE- {
 		background: var(--foreground-color) !important;
 	}
 }
 
 /* Achievement Popup on Hover - Overlay */
-._2_lmTz0tA4NOSle5WaO1PZ {
+._4XPgNWVf7Kk- {
 	/* Background Container */
-	.rYBZBWnNW6m-N9vX0Chce {
+	._3hffuT4F3zE- {
 		background: radial-gradient(
 			ellipse farthest-corner at 20% 30%,
 			var(--background-color) 0%,
@@ -157,7 +157,7 @@
 	}
 
 	/* Achievement Details (Unlock Date, % Players Unlocked) */
-	._2KA0p5xYePYygXUbjjsPzA {
+	.vNJSR5iMfnE- {
 		background: linear-gradient(
 			to bottom,
 			color-mix(in srgb, var(--background-color) 80%, transparent) 5%,
@@ -168,6 +168,6 @@
 }
 
 /* Achievement Title + Description */
-._1s_9cSxUjb4609MSH0EjWH > div {
+._5uKxIzwAE-U- > div {
 	color: var(--textcolor) !important;
 }

@@ -1,61 +1,61 @@
 /* Top Bar */
-._3Z7VQ1IMk4E3HsHvrkLNgo {
+.d6lC1DgobB8- {
 	background: var(--foreground-color);
 }
 
 /* URL Refresh Icon */
-._1bGewp3tfzqAF6fVTFFUOz .UkR3sY319PuaUNuUWks2K ._3KaB94Jl4r0hFkthDPJy09:hover {
+.AG1LMhd36Ls- ._2qaCGzBcyVI- .gQ1eYGQmceY-:hover {
 	background-color: var(--foreground-lighter-color);
 }
 
 /* URL bar in the Store */
-.UkR3sY319PuaUNuUWks2K {
+._2qaCGzBcyVI- {
 	background-color: var(--foreground-color) !important;
 }
-._1bGewp3tfzqAF6fVTFFUOz
-	.UkR3sY319PuaUNuUWks2K
-	._2m_orETo6AghzAnc0sISCt
-	.MZPxEZcxAGtPDf1NYtouS {
+.AG1LMhd36Ls-
+	._2qaCGzBcyVI-
+	.g3QfAAQoQkU-
+	.Sp7UnemH-R4- {
 	color: var(--textcolor);
 }
 /* URL On Hover */
-._1bGewp3tfzqAF6fVTFFUOz .UkR3sY319PuaUNuUWks2K ._2m_orETo6AghzAnc0sISCt:hover {
+.AG1LMhd36Ls- ._2qaCGzBcyVI- .g3QfAAQoQkU-:hover {
 	background-color: var(--foreground-lighter-color) !important;
 }
-._1bGewp3tfzqAF6fVTFFUOz
-	.UkR3sY319PuaUNuUWks2K
-	._2m_orETo6AghzAnc0sISCt:hover
-	.MZPxEZcxAGtPDf1NYtouS {
+.AG1LMhd36Ls-
+	._2qaCGzBcyVI-
+	.g3QfAAQoQkU-:hover
+	.Sp7UnemH-R4- {
 	color: var(--yourcolor);
 }
 
 /* URL 'Copied' popup */
-._3cXgxM5dBuTxGOOYw0lxsP {
+.LkpiY6lySGY- {
 	background-color: var(--background-color);
 	color: var(--yourcolor);
 }
 
 /* Page Tab Text */
-._7AlhCx3XGzBeIrQaCneUD ._19axKcqYRuaJ8vdYKYmtTQ {
+._9i6wly5eFP8- ._7Ncqx72nJZs- {
 	color: var(--textcolor);
 }
 
 /* Page Active Tab */
-._7AlhCx3XGzBeIrQaCneUD._1gqEjB5QsKT_NftD1dEsdZ:not(._2cO0HdvLEGAdhosLekWsmo)
-	._19axKcqYRuaJ8vdYKYmtTQ {
+._9i6wly5eFP8-._1CKlUMeUypQ-:not(.bCgE577BMXA-)
+	._7Ncqx72nJZs- {
 	color: var(--yourcolor);
 }
-._7AlhCx3XGzBeIrQaCneUD._1gqEjB5QsKT_NftD1dEsdZ:not(._2cO0HdvLEGAdhosLekWsmo)
-	._19axKcqYRuaJ8vdYKYmtTQ::after {
+._9i6wly5eFP8-._1CKlUMeUypQ-:not(.bCgE577BMXA-)
+	._7Ncqx72nJZs-::after {
 	background: var(--yourcolor);
 }
 
 /* Page Tab Hover */
-._7AlhCx3XGzBeIrQaCneUD._3rgV8pPmQvZC-01x91-q-N:hover {
+._9i6wly5eFP8-._3rgV8pPmQvZC-01x91-q-N:hover {
 	color: var(--yourcolor);
 }
 
 /* Bottom Bar */
-._3vCzSrrXZzZjVJFZNg9SGu {
+._--1xTZwIX4E- {
 	background: var(--foreground-color);
 }
