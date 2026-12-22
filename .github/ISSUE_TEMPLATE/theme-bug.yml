@@ -1,0 +1,25 @@
+name: Report a theme bug
+description: Show where Steamy-Cyanide looks wrong in Steam.
+body:
+  - type: input
+    id: view
+    attributes:
+      label: Affected view
+      placeholder: Library > Game details > Activity
+    validations:
+      required: true
+  - type: upload
+    id: screenshot
+    attributes:
+      label: Screenshot of the affected view
+      description: Show the problem with the theme enabled. Hide any private messages or account details first.
+    validations:
+      required: true
+      accept: ".png,.jpg,.jpeg,.webp,.gif"
+  - type: textarea
+    id: problem
+    attributes:
+      label: What looks wrong?
+      description: Describe what you expected and any steps needed to reproduce the problem.
+    validations:
+      required: true
